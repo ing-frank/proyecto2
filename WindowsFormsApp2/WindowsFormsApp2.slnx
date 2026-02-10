@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../WindowsFormsApp1/WindowsFormsApp1.csproj" Id="0b0b4430-b4a2-4d2a-b82a-23acb59ace0b" />
+  <Project Path="WindowsFormsApp2.csproj" Id="698b03d5-6143-478d-b2df-4cd6a47f0765" />
+</Solution>
